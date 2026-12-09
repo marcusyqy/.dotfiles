@@ -1,6 +1,6 @@
 {
-  "lastChangelogVersion": "1.6.0",
-  "defaultProvider": "anthropic",
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "ai-studio-claude",
   "defaultModel": "claude-opus-5-5",
   "images": {
     "blockImages": false
@@ -9,7 +9,6 @@
     "anthropicExtraUsage": false
   },
   "packages": [
-    "npm:pi-deltabox",
     "npm:pi-memory",
     "npm:pi-simplify",
     "npm:pi-mcp-adapter",

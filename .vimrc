@@ -6,14 +6,14 @@ set shiftwidth=2
 set expandtab
 set ai
 set si
-set number
+" set number
 set hlsearch
 set ruler
 set undodir=$HOME/.vim/undodir/
 set dir=$HOME/.vim/tmp/
 set background=dark
-set rnu
-set nu
+" set rnu
+" set nu
 set incsearch
 
 nnoremap <leader>y "+y$

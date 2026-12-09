@@ -1,0 +1,24 @@
+# Warm archival parchment companion to the Neovim Vellum light theme.
+background = #faf6ec
+foreground = #2b2723
+cursor-color = #8c4a1c
+cursor-text = #faf6ec
+selection-background = #dae5e6
+selection-foreground = #2b2723
+
+palette = 0=#faf6ec
+palette = 1=#b03a2e
+palette = 2=#4a6e2c
+palette = 3=#6e4700
+palette = 4=#2b5c8a
+palette = 5=#794378
+palette = 6=#1f6c66
+palette = 7=#2b2723
+palette = 8=#998f7e
+palette = 9=#be2d25
+palette = 10=#4a6e2c
+palette = 11=#9a3f0e
+palette = 12=#2b5c8a
+palette = 13=#794378
+palette = 14=#1f6c66
+palette = 15=#1a1715

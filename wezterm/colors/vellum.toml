@@ -1,0 +1,41 @@
+# Warm archival parchment companion to the Neovim Vellum light theme.
+[metadata]
+name = "vellum"
+
+[colors]
+background = "#faf6ec"
+foreground = "#2b2723"
+cursor_bg = "#8c4a1c"
+cursor_fg = "#faf6ec"
+cursor_border = "#8c4a1c"
+selection_bg = "#dae5e6"
+selection_fg = "#2b2723"
+scrollbar_thumb = "#c4b89f"
+split = "#c4b89f"
+ansi = ["#faf6ec", "#b03a2e", "#4a6e2c", "#6e4700", "#2b5c8a", "#794378", "#1f6c66", "#2b2723"]
+brights = ["#998f7e", "#be2d25", "#4a6e2c", "#9a3f0e", "#2b5c8a", "#794378", "#1f6c66", "#1a1715"]
+
+[colors.tab_bar]
+background = "#faf6ec"
+inactive_tab_edge = "#5c554c"
+
+[colors.tab_bar.active_tab]
+bg_color = "#2b2723"
+fg_color = "#faf6ec"
+intensity = "Bold"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#eae2d0"
+fg_color = "#5c554c"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#ddd3bd"
+fg_color = "#2b2723"
+
+[colors.tab_bar.new_tab]
+bg_color = "#eae2d0"
+fg_color = "#5c554c"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#ddd3bd"
+fg_color = "#2b2723"

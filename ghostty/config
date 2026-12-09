@@ -6,6 +6,7 @@ font-family = "Berkeley Mono SemiCondensed"
 # theme = "Raycast Dark"
 # theme = "Kitty Default"
 # theme = coolbeans_light
+# theme = vellum
 theme = coolbeans
 
 
