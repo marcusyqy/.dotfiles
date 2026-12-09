@@ -49,10 +49,10 @@ config.tab_bar_at_bottom = true
 -- config.show_tab_index_in_tab_bar = false
 config.tab_max_width = 32
 
-config.color_scheme = 'coolbeans'
+-- config.color_scheme = 'coolbeans'
 -- config.color_scheme = 'original_dark'
 -- config.color_scheme = 'coolbeans_light'
--- config.color_scheme = 'vellum'
+config.color_scheme = 'vellum'
 
 -- config.colors = {
 --   foreground = "#ffffff",
