@@ -116,12 +116,14 @@ vim.opt.cmdheight = 1
 vim.opt.shortmess:append("c")
 vim.opt.colorcolumn = "" -- "120"
 
-vim.o.background = "dark"
+vim.o.background = "light"
 vim.opt.mouse= "a"
 
 vim.opt.cinoptions="l1"
 vim.opt.termguicolors=true
 -- vim.opt.termguicolors = os.getenv("SSH_TTY") == nil
+vim.cmd.colorscheme("vellum")
+-- vim.cmd.colorscheme("coolbeans")
 
 -- vim.opt.showbreak='↪'
 vim.opt.list = true
@@ -1144,7 +1146,11 @@ require("lazy").setup({
         --   ['textDocument/hover'] = vim.lsp.with(vim.lsp.handlers.hover, { border = border }),
         --   ['textDocument/signatureHelp'] = vim.lsp.with(vim.lsp.handlers.signature_help, { border = border }),
         -- }
-        vim.lsp.set_log_level("error")
+        if vim.lsp.log and vim.lsp.log.set_level then
+          vim.lsp.log.set_level("error")
+        else
+          vim.lsp.set_log_level("error")
+        end
 
         vim.lsp.config("pylsp", {
           capabilities = capabilities,
@@ -2027,8 +2033,7 @@ if vim.g.neovide then
   neovide_defaults()
 end
 
-vim.cmd.colorscheme("vellum")
--- vim.cmd.colorscheme("coolbeans")
+-- Colorscheme is loaded earlier (before lazy.setup) so startup warnings use its highlights.
 
 -- vim.cmd([[
 -- colorscheme default

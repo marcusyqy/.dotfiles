@@ -38,7 +38,7 @@ local defaults = {
     red = "#b03a2e",
     hard_red = "#be2d25",
     orange = "#9a3f0e",
-    yellow = "#6e4700",
+    yellow = "#9a5b00",
     green = "#4a6e2c",
     teal = "#1f6c66",
     blue = "#2b5c8a",
@@ -166,24 +166,24 @@ hi("Todo", style("headings", { fg = c.fg, bg = c.search_bg }))
 
 -- Diagnostics
 hi("DiagnosticError", { fg = c.hard_red })
-hi("DiagnosticWarn", { fg = c.yellow })
+hi("DiagnosticWarn", { fg = c.yellow, bold = true })
 hi("DiagnosticInfo", { fg = c.blue })
 hi("DiagnosticHint", { fg = c.teal })
 hi("DiagnosticOk", { fg = c.green })
 hi("DiagnosticVirtualTextError", { fg = c.hard_red, bg = c.diff_delete_bg })
-hi("DiagnosticVirtualTextWarn", { fg = c.yellow, bg = c.diff_text_bg })
+hi("DiagnosticVirtualTextWarn", { fg = c.yellow, bg = c.diff_text_bg, bold = true })
 hi("DiagnosticVirtualTextInfo", { fg = c.blue, bg = c.diff_change_bg })
 hi("DiagnosticVirtualTextHint", { fg = c.teal, bg = c.bg_alt })
 hi("DiagnosticUnderlineError", { sp = c.hard_red, undercurl = true })
-hi("DiagnosticUnderlineWarn", { sp = c.yellow, undercurl = true })
+hi("DiagnosticUnderlineWarn", { sp = "#c47400", undercurl = true })
 hi("DiagnosticUnderlineInfo", { sp = c.blue, undercurl = true })
 hi("DiagnosticUnderlineHint", { sp = c.teal, undercurl = true })
 hi("DiagnosticSignError", { fg = c.hard_red })
-hi("DiagnosticSignWarn", { fg = c.yellow })
+hi("DiagnosticSignWarn", { fg = c.yellow, bold = true })
 hi("DiagnosticSignInfo", { fg = c.blue })
 hi("DiagnosticSignHint", { fg = c.teal })
 hi("DiagnosticFloatingError", { fg = c.hard_red })
-hi("DiagnosticFloatingWarn", { fg = c.yellow })
+hi("DiagnosticFloatingWarn", { fg = c.yellow, bold = true })
 hi("DiagnosticFloatingInfo", { fg = c.blue })
 hi("DiagnosticFloatingHint", { fg = c.teal })
 
