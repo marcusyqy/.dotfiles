@@ -51,7 +51,7 @@ config.tab_max_width = 32
 
 -- config.color_scheme = 'coolbeans'
 -- config.color_scheme = 'original_dark'
-config.color_scheme = 'vellum'
+-- config.color_scheme = 'vellum'
 
 -- config.colors = {
 --   foreground = "#ffffff",

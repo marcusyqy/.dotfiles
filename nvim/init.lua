@@ -122,8 +122,8 @@ vim.opt.mouse= "a"
 vim.opt.cinoptions="l1"
 vim.opt.termguicolors=true
 -- vim.opt.termguicolors = os.getenv("SSH_TTY") == nil
-vim.cmd.colorscheme("vellum")
--- vim.cmd.colorscheme("coolbeans")
+-- vim.cmd.colorscheme("vellum")
+vim.cmd.colorscheme("coolbeans")
 
 -- vim.opt.showbreak='↪'
 vim.opt.list = true
