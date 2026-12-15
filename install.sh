@@ -78,6 +78,8 @@ link_pi() {
     rm $HOME/.pi/agent/settings.json
     ln -s $DOTFILES/pi/keybindings.json $HOME/.pi/agent/keybindings.json
     ln -s $DOTFILES/pi/settings.json $HOME/.pi/agent/settings.json
+    ln -s $DOTFILES/pi/extensions $HOME/.pi/agent/extensions
+    ln -s $DOTFILES/pi/themes $HOME/.pi/agent/themes
 }
 
 link_nvim

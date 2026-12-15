@@ -28,3 +28,5 @@ mklink "%userprofile%\.claude\settings.json" "%userprofile%\.dotfiles\claude\set
 mkdir "%userprofile%\.pi\agent"
 mklink "%userprofile%\.pi\agent\keybindings.json" "%userprofile%\.dotfiles\pi\keybindings.json"
 mklink "%userprofile%\.pi\agent\settings.json" "%userprofile%\.dotfiles\pi\settings.json"
+mklink /d "%userprofile%\.pi\agent\extensions" "%userprofile%\.dotfiles\pi\extensions"
+mklink /d "%userprofile%\.pi\agent\themes" "%userprofile%\.dotfiles\pi\themes"
