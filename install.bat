@@ -30,3 +30,10 @@ mklink "%userprofile%\.pi\agent\keybindings.json" "%userprofile%\.dotfiles\pi\ke
 mklink "%userprofile%\.pi\agent\settings.json" "%userprofile%\.dotfiles\pi\settings.json"
 mklink /d "%userprofile%\.pi\agent\extensions" "%userprofile%\.dotfiles\pi\extensions"
 mklink /d "%userprofile%\.pi\agent\themes" "%userprofile%\.dotfiles\pi\themes"
+
+mkdir "%userprofile%\.agents"
+mkdir "%userprofile%\.claude\skills"
+mklink "%userprofile%\.claude\CLAUDE.md" "%userprofile%\.dotfiles\agents\AGENTS.md"
+mklink "%userprofile%\.pi\agent\AGENTS.md" "%userprofile%\.dotfiles\agents\AGENTS.md"
+mklink /d "%userprofile%\.agents\skills" "%userprofile%\.dotfiles\agents\skills"
+for /d %%s in ("%userprofile%\.dotfiles\agents\skills\*") do mklink /d "%userprofile%\.claude\skills\%%~nxs" "%%s"

@@ -82,6 +82,10 @@ link_pi() {
     ln -s $DOTFILES/pi/themes $HOME/.pi/agent/themes
 }
 
+link_agents() {
+    sh $DOTFILES/agents/link.sh
+}
+
 link_nvim
 link_tmux
 link_wezterm
@@ -94,3 +98,4 @@ link_zshrc
 link_bashrc
 link_claude
 link_pi
+link_agents
