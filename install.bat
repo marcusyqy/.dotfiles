@@ -37,3 +37,7 @@ mklink "%userprofile%\.claude\CLAUDE.md" "%userprofile%\.dotfiles\agents\AGENTS.
 mklink "%userprofile%\.pi\agent\AGENTS.md" "%userprofile%\.dotfiles\agents\AGENTS.md"
 mklink /d "%userprofile%\.agents\skills" "%userprofile%\.dotfiles\agents\skills"
 for /d %%s in ("%userprofile%\.dotfiles\agents\skills\*") do mklink /d "%userprofile%\.claude\skills\%%~nxs" "%%s"
+
+del /q "%userprofile%\.wslconfig"
+mklink "%userprofile%\.wslconfig" "%userprofile%\.dotfiles\windows\.wslconfig"
+
