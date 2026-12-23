@@ -1,7 +1,5 @@
 {
-  "lastChangelogVersion": "1.9.0",
-  "defaultProvider": "ai-studio",
-  "defaultModel": "blade2:Qwen3.8-Flash-Next",
+  "lastChangelogVersion": "1.11.0",
   "images": {
     "blockImages": false
   },
@@ -13,12 +11,13 @@
     "npm:pi-mcp-adapter",
     "npm:pi-web-access",
     "npm:pi-syntax-highlight",
+    "npm:pi-remember-model",
     "npm:pi-code-previews"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:awesome-pi-themes\",\"scope\":\"user\"}": "1.2.19",
     "{\"source\":\"npm:pi-syntax-highlight\",\"scope\":\"user\"}": "0.3.0"
   },
