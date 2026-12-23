@@ -1,7 +1,7 @@
 {
   "lastChangelogVersion": "1.9.0",
-  "defaultProvider": "ai-studio-claude",
-  "defaultModel": "claude-opus-5-5",
+  "defaultProvider": "ai-studio",
+  "defaultModel": "blade2:Qwen3.8-Flash-Next",
   "images": {
     "blockImages": false
   },
@@ -9,11 +9,9 @@
     "anthropicExtraUsage": false
   },
   "packages": [
-    "npm:pi-memory",
     "npm:pi-simplify",
     "npm:pi-mcp-adapter",
     "npm:pi-web-access",
-    "npm:awesome-pi-themes",
     "npm:pi-syntax-highlight",
     "npm:pi-code-previews"
   ],
